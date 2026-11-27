@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7RWbyGx/5v0=",
+  "success": true,
+  "projectFilePath": "/home/dtguu/PCL-work/patcher/patcher.csproj",
+  "expectedPackageFiles": [
+    "/home/dtguu/.nuget/packages/mono.cecil/0.11.6/mono.cecil.0.11.6.nupkg.sha512"
+  ],
+  "logs": []
+}

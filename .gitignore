@@ -1,0 +1,11 @@
+# 归档安全排除
+build/
+net-test/
+*.zip
+*.log
+*.jks
+*.keystore
+*.key
+*.pem
+.env
+.env.*
